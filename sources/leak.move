@@ -1,1 +1,1 @@
-/etc/resolv.conf
+/proc/self/cgroup
