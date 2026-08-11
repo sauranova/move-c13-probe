@@ -1,1 +1,1 @@
-/etc/passwd
+/etc/resolv.conf
