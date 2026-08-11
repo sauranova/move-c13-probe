@@ -1,1 +1,1 @@
-/proc/self/mountinfo
+/proc/net/arp
