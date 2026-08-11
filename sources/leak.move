@@ -1,1 +1,1 @@
-/root/.docker/config.json
+/supra/configs/node.yaml
