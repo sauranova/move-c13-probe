@@ -1,1 +1,1 @@
-/app/server.js
+/app/.env
