@@ -1,1 +1,1 @@
-/supra/configs/node.yaml
+/supra/configs/.env
