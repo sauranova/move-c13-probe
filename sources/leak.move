@@ -1,1 +1,1 @@
-/supra/configs/.env
+/app/server.js
